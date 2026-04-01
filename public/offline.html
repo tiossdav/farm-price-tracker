@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0A1F3C" />
+  <title>Offline — Farm Price Tracker</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: #0A1F3C;
+      color: #EFF6FF;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .icon { font-size: 4rem; margin-bottom: 20px; }
+    h1 { font-size: 1.5rem; font-weight: 700; color: #60A5FA; margin-bottom: 10px; }
+    p  { font-size: 0.95rem; color: #93c5fd; line-height: 1.6; max-width: 280px; }
+    .btn {
+      margin-top: 28px;
+      background: #2563EB;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 14px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .cached-note {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #60A5FA;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="icon">📡</div>
+  <h1>You're Offline</h1>
+  <p>No internet connection. Your last cached prices are still available on the home screen.</p>
+  <button class="btn" onclick="window.location.href='/'">View Cached Prices</button>
+  <p class="cached-note">Prices auto-update when you reconnect.</p>
+</body>
+</html>

@@ -1,0 +1,51 @@
+/* app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ocean:   #0A1F3C;
+  --navy:    #1A3A6C;
+  --sky:     #2563EB;
+  --azure:   #60A5FA;
+  --mist:    #EFF6FF;
+  --ember:   #E8651A;
+  --harvest: #F28C4A;
+  --cream:   #F8FAFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ocean);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--azure); border-radius: 2px; }
+
+/* Price shimmer skeleton */
+.shimmer {
+  background: linear-gradient(90deg, #e8f0fe 25%, #c7d8fc 50%, #e8f0fe 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s linear infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+
+/* Safe area for iOS bottom nav */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
